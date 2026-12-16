@@ -56,13 +56,13 @@ If the user asks to stop early, stop interviewing. Summarize the current agreeme
 
 ## Restate and deliver {:#delivery}
 
-After the closure check passes, restate the goal in one sentence and summarize any consequential boundaries. Ask whether that matches the intended outcome. Apply corrections to the ledger, revisit affected decisions, and repeat the closure check only when the correction is substantive.
+After the closure check passes, restate the goal in one sentence and summarize any consequential boundaries. Show separately any concrete constraints whose exact wording should carry into the requirements summary, and ask the user to approve the goal and those constraints together. Apply corrections to the ledger, revisit affected decisions, and repeat the closure check only when the correction is substantive.
 
 Once aligned, deliver a concise requirements summary containing:
 
 - Goal and intended users or audience.
 - Scope and non-goals.
-- User-decided constraints and behavior.
+- User-decided constraints and behavior. Keep the exact wording of constraints the user explicitly approved with the restatement, and present only wording from this interview as approved.
 - Expected outputs and observable acceptance criteria.
 - Verified context, kept separate from requirements.
 - Assumptions, deferred decisions, and remaining risks.
